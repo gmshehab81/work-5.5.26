@@ -1,0 +1,139 @@
+.c1{
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    border: 1px solid blue;
+}
+.c1:hover{
+    transform: translate(100px, 50px);
+}
+.c2{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(228, 153, 153);
+    border: 1px solid rgb(80, 80, 139);
+}
+.c2:hover{
+     transform: translate(100px, 50px);
+     transform: rotate(50deg);
+
+}
+.c3{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(136, 8, 8);
+    border: 1px solid rgb(8, 8, 209);
+}
+.c3:hover{
+     transform: translate(100px, 50px);
+     transform: rotate(50deg);
+     transform: scale(2, 3);
+}
+.c4{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(83, 79, 79);
+    border: 1px solid rgb(243, 14, 14);
+}
+.c4:hover{
+     transform: translate(100px, 50px);
+     transform: rotate(50deg);
+     transform: scale(0.5, 0.5);
+}
+.test_body{
+    display: flex;
+    gap: 20px;
+}
+.t1{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(83, 79, 79);
+    border: 1px solid rgb(243, 14, 14);
+}
+.t1:hover{
+     transform: translate(100px, 50px);
+     transform: rotate(50deg);
+     transform: scale(0.5, 0.5);
+}
+
+.t2{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(136, 8, 8);
+    border: 1px solid rgb(8, 8, 209);
+
+}
+.t2:hover{
+     transform: translate(100px, 50px);
+     transform: rotate(50deg);
+     transform: scale(1, 2);
+}
+
+.t4{
+    width: 200px;
+    height: 200px;
+    border: 1px solid rgb(243, 14, 14); 
+    background-color: salmon;
+    margin: 0 auto;
+    transition: width 4s, height 4s, transform 4s, background-color 4s;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+.t4:hover{
+    width: 400px;
+    height: 400px;
+    background-color: rgb(8, 8, 209);
+}
+/* animation */
+.c6{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(8, 8, 209);
+    animation-name: myAnimation;
+    animation-duration: 10s;
+    margin: auto;
+    position: relative;
+    animation-iteration-count: infinite;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    
+
+}
+@keyframes myAnimation{
+    /* from{
+        background-color: saddlebrown;
+    }
+    to{
+        background-color: rgb(80, 80, 139);
+    } */
+  /* 0%   {background-color: red;}
+  25%  {background-color: yellow;}
+  50%  {background-color: blue;}
+  100% {background-color: green;} */
+  0%   {background-color:red; left:0px; top:0px;}
+  25%  {background-color:yellow; left:200px; top:0px;}
+  50%  {background-color:blue; left:200px; top:200px;}
+  75%  {background-color:green; left:0px; top:200px;}
+  100% {background-color:red; left:0px; top:0px;}
+}
+
+:root{
+    --primary-bg-color: red;
+    --font-color: rgb(3, 3, 3);
+    --button-color: rgb(15, 158, 110);
+    --font-size: 20px;
+
+
+}
+.c8{
+    background-color: var(--primary-bg-color);
+    color: var(--font-color);
+    font-size:var(--font-size);
+    
+
+}

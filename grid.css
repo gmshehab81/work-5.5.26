@@ -1,0 +1,46 @@
+.contoner{
+    width: 100%;
+    height: 400PX;
+    border: 2PX SOLID GREEN;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    gap: 5px;
+}
+
+
+.contoner div{
+background-color: aqua;
+border: 1PX SOLID BLUE;
+padding: 10PX;
+font-size: 24PX;
+text-align: center;
+color: black;
+font-weight: bold;
+}
+
+.v1{
+    border: 1px solid black;
+    width: 300px;
+    height: 500px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border-radius: 12px;
+    border: 1px solid black;
+    align-items: center;
+    justify-content: center;
+}
+.v1 h3,p{
+    text-align: center;
+}
+
+.parent{
+    width: 100%;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+h1{
+    text-align: center;
+}
